@@ -1,0 +1,8 @@
+[workspace]
+members = ["crates/organon", "crates/organon-sdk"]
+resolver = "2"
+
+[workspace.package]
+version = "0.0.0-alpha"
+edition = "2024"
+repository = "https://github.com/cwahn/organon"

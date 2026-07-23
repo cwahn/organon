@@ -1,0 +1,6 @@
+# organon-sdk
+
+Rust SDK for the Organon data governance and orchestration platform.
+
+This alpha package establishes the crate name while the SDK's public API is
+being prepared. It is not ready for production use.

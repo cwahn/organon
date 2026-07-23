@@ -1,0 +1,8 @@
+[package]
+name = "organon-sdk"
+version.workspace = true
+edition.workspace = true
+description = "Rust SDK for the Organon platform"
+repository.workspace = true
+license-file = "../../LICENSE"
+readme = "README"

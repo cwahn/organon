@@ -1,0 +1,8 @@
+[package]
+name = "organon"
+version.workspace = true
+edition.workspace = true
+description = "Data governance and orchestration platform"
+repository.workspace = true
+license-file = "../../LICENSE"
+readme = "README"

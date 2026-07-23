@@ -1,0 +1,6 @@
+# organon
+
+Core Rust library for the Organon data governance and orchestration platform.
+
+This alpha package establishes the crate name while Organon's public API is
+being prepared. It is not ready for production use.

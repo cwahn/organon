@@ -1,0 +1,15 @@
+# Organon
+
+Organon is a data governance and orchestration platform currently under active
+development.
+
+This repository hosts the public Rust package names for the upcoming Organon
+platform and its SDK:
+
+- `organon`: core Organon library
+- `organon-sdk`: Rust SDK for the Organon platform
+
+The `0.0.0-alpha` releases establish the package layout while the public API is
+being prepared. Do not depend on them for production use yet.
+
+Questions can be raised through this repository's issue tracker.
